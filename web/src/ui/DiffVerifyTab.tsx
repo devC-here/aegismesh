@@ -116,6 +116,8 @@ export function DiffVerifyTab({ incident, trace }: DiffVerifyTabProps) {
         </div>
         <div className="panel-body">
           <textarea
+            id="sandbox-patch-editor"
+            name="sandboxPatchEditor"
             className="code-editor"
             value={liveCode}
             onChange={(e) => setLiveCode(e.target.value)}

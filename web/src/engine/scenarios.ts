@@ -10,7 +10,7 @@ export const SCENARIOS: Incident[] = [
     category: "Database / SQL",
     summary:
       "Executive net-revenue query double-counts order line items and refunds due to an unaggregated 1:N:M join fan-out.",
-    symptom: "Dashboard reports $586.00 net revenue vs Finance ledger ground truth $268.00 (+118.7% inflation).",
+    symptom: "Dashboard reports $516.00 net revenue vs Finance ledger ground truth $268.00 (+92.5% inflation across 13 fan-out rows).",
     slaTarget: "Exact cent parity ($268.00) across 5 orders, 0 fan-out duplicates.",
     rootCauseHint:
       "Joining `orders -> order_items` and `orders -> refunds` simultaneously multiplies each item row by refund count and each refund row by item count. Pre-aggregate both child tables in CTEs before joining to `orders`.",

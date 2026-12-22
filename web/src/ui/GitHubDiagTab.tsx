@@ -29,6 +29,8 @@ export function GitHubDiagTab() {
 
       <div className="inline-flex" style={{ width: "100%", flexWrap: "wrap" }}>
         <input
+          id="github-repo-slug"
+          name="githubRepoSlug"
           className="input mono"
           style={{ flex: 1, minWidth: 220 }}
           value={repo}

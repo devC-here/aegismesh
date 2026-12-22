@@ -55,6 +55,8 @@ export function SettingsTab({
             </span>
             <label className="inline-flex" style={{ fontSize: 11, cursor: "pointer" }}>
               <input
+                id="bridge-enabled"
+                name="bridgeEnabled"
                 type="checkbox"
                 checked={bridge.enabled}
                 onChange={(e) => onChangeBridge({ ...bridge, enabled: e.target.checked })}
@@ -91,6 +93,8 @@ export function SettingsTab({
             </span>
             <label className="inline-flex" style={{ fontSize: 11, cursor: "pointer" }}>
               <input
+                id="byok-enabled"
+                name="byokEnabled"
                 type="checkbox"
                 checked={byok.enabled}
                 onChange={(e) => onChangeByok({ ...byok, enabled: e.target.checked })}

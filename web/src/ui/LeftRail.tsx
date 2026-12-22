@@ -159,6 +159,8 @@ export function LeftRail({
                 <div key={fault} className={`fault-row ${checked ? "armed" : ""}`}>
                   <label className="fault-label-wrap">
                     <input
+                      id={`fault-toggle-${fault}`}
+                      name={`fault-${fault}`}
                       type="checkbox"
                       checked={checked}
                       onChange={() => onToggleFault(fault)}
