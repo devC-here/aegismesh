@@ -1,7 +1,8 @@
 # AegisMesh — Devpost Submission Package
 
+> **Status:** **OFFICIALLY SUBMITTED & VERIFIED (`#1360137`)** — [devpost.com/software/aegismesh-dlar13](https://devpost.com/software/aegismesh-dlar13) *(editable until Dec 31, 2026 @ 8:45 PM IST / 10:15 AM EST)*
 > **Hackathon:** Zyrelyx Global AI Hackathon (`$15,000` cash: `$7K / $5K / $3K` + Adaption Labs credits)
-> **Deadline:** December 31, 2026 @ 8:45 PM IST (`15:15 UTC`)
+> **Deadline:** December 31, 2026 @ 8:45 PM IST (`15:15 UTC`) · **Winners:** January 9, 2027 @ 9:00 AM IST (`03:30 UTC`)
 > **Author:** Dev Chaudhary (`devC-here`)
 
 ---
@@ -13,7 +14,7 @@
 | **Live Deployment (Zero Cold Start, Incognito-Safe)** | `https://devc-here.github.io/aegismesh/` |
 | **Public GitHub Repository + README** | `https://github.com/devC-here/aegismesh` |
 | **Architecture Deep Dive** | [`ARCHITECTURE.md`](ARCHITECTURE.md) |
-| **Walkthrough Video (2–4 min target, Unlisted)** | *Upload rendered `aegismesh_walkthrough.mp4` (`~2:26`, 1080p H.264) to YouTube/Vimeo Unlisted and paste URL here* |
+| **Walkthrough Video (2–4 min target, Unlisted)** | https://youtu.be/4EKPwiW0f7k (`Unlisted`, `2:22`, `Checks complete. No issues found.`) |
 | **License** | MIT (`LICENSE`) |
 
 ---
